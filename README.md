@@ -1,1 +1,1 @@
-The universe has no README.
+	Less is more
